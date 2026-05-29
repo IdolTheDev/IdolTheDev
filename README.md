@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center">
+  <br>
+  <a href="https://github.com/Piotrixek"></a>
+  Idol
+  <br>
+</h1>
 
-<!--
-**IdolTheDev/IdolTheDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=9A05BD&width=435&lines=Reverse+Engineering;Game+Mods;Scripting" alt="Typing SVG" />
+</a>
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  | Software & Game Modification | Reverse Engineering | 
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
+<br>
+<img src="https://img.shields.io/badge/IDA_Pro-1f2129?style=for-the-badge&logo=ida&logoColor=white" />
+<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white" />
+
+</div>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IdolTheDev&theme=radical&hide_border=true&count_private=true" alt="GitHub Streak" />
+</p>
