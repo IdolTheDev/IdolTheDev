@@ -28,3 +28,7 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=IdolTheDev&theme=radical&hide_border=true&count_private=true" alt="GitHub Streak" />
 </p>
+
+<p align="center">
+  <img src="https://lanyard.cnrad.dev/api/1130659138888798280?showDisplayName=true&animatedDecoration=false&hideDecoration=true&hideStatus=true&hideBadges=true&theme=dark&idleMessage=nothing&borderRadius=40" alt="Typing SVG" />
+</p>
