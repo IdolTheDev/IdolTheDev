@@ -30,5 +30,5 @@
 </p>
 
 <p align="center">
-  <img src="https://lanyard.cnrad.dev/api/1130659138888798280?showDisplayName=true&animatedDecoration=false&hideDecoration=true&hideStatus=true&hideBadges=true&theme=dark&idleMessage=nothing&borderRadius=40" alt="Typing SVG" />
+  <a href="https://discord.com/users/1130659138888798280"><img src="https://lanyard.cnrad.dev/api/1130659138888798280?showDisplayName=true&animatedDecoration=false&hideDecoration=true&hideStatus=true&hideBadges=true&theme=dark&idleMessage=nothing&borderRadius=40" /></a>
 </p>
